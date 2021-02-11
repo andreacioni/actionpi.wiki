@@ -1,1 +1,18 @@
-Welcome to the actionpi wiki!
+# Index
+ 
+ - [Introduction]()
+ - [Getting Started]()
+    - [Bill of Materials]()
+    - [Write SD Card Image]()
+    - [Print 3D Case]()
+    - [Put Things Togheter]()
+ - [WiFi Setup]()
+    - [Hotspot]()
+    - [Client]()
+ - [Web Interface]()
+ - [Advanced]()
+    - [Serial Access]()
+    - [Postman API]()
+ - [Known Issues/Limitations]()
+ - [Pinout]()
+ - [F.A.Q.]()
